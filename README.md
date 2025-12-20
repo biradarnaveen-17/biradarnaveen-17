@@ -1,26 +1,139 @@
-<h1 align="center">Hi 👋, I'm Naveen Biradar</h1>
-<h3 align="center">A passionate frontend developer and UI/UX Designer from India</h3>
-
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=biradarnaveen-17&label=Profile%20views&color=0e75b6&style=flat" alt="biradarnaveen-17" /> </p>
-
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=biradarnaveen-17" alt="biradarnaveen-17" /></a> </p>
-
-- 🔭 I’m currently working on [AI Based Smart Attendance System](https://github.com/biradarnaveen-17/AI-Based-Smart-Attendance-System.git)
-
-- 👨‍💻 All of my projects are available at [https://naveenbiradarportfolio.netlify.app/](https://naveenbiradarportfolio.netlify.app/)
-
-- 📫 How to reach me **biradarnaveen17@gmail.com**
-
-- 📄 Know about my experiences [https://drive.google.com/file/d/1F56SS1obdtG2V4otb3hF0_7TxC1dEW4U/view?usp=drive_link](https://drive.google.com/file/d/1F56SS1obdtG2V4otb3hF0_7TxC1dEW4U/view?usp=drive_link)
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/naveen biradar" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="naveen biradar" height="30" width="40" /></a>
-<a href="https://www.hackerrank.com/biradarnaveen" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="biradarnaveen" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/biradarnaveen" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="biradarnaveen" height="30" width="40" /></a>
+<!-- Cartoon Profile Image -->
+<p align="center">
+  <img src="https://avatars.githubusercontent.com/u/9919?s=200&v=4"
+       alt="Naveen Biradar Avatar"
+       width="180" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> </p>
+<h1 align="center">Hi 👋, I'm Naveen Biradar</h1>
 
-<p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=biradarnaveen-17&show_icons=true&locale=en&layout=compact" alt="biradarnaveen-17" /></p>
+<h3 align="center">
+Creative UI/UX Designer – Frontend Developer<br/>
+Engineering Student | India 🇮🇳
+</h3>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=biradarnaveen-17&label=Profile%20Views&color=0e75b6&style=flat" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=biradarnaveen-17&theme=flat&no-frame=true&row=1" />
+</p>
+
+---
+
+## 👨‍💻 About Me
+
+I’m a **Frontend Developer and UI/UX enthusiast** currently pursuing  
+**Information Science & Engineering at BMS Institute of Technology & Management**.
+
+I enjoy transforming ideas into **clean, usable, and responsive web interfaces** — starting from **design in Figma** to **frontend implementation** using HTML, CSS, and JavaScript.
+
+I also have a working foundation in **Java, JDBC, and MySQL**, which helps me understand how frontend and backend systems connect.  
+I like building **end-to-end projects** with a focus on **usability, structure, and performance**.
+
+---
+
+## 🎓 Education
+
+- **BE – Information Science & Engineering**  
+  BMS Institute of Technology & Management (2023 – 2027)
+
+- **PUC – Karnataka State Board**  
+  Bapuji Independent PU College (2020 – 2022)
+
+- **SSLC – Karnataka State Board**  
+  Government High School, Jevoor (2019 – 2020)
+
+---
+
+## 🔭 Currently Working On
+
+- **AI-Based Smart Attendance System**  
+  👉 <a href="https://github.com/biradarnaveen-17/AI-Based-Smart-Attendance-System.git">View Repository</a>
+
+---
+
+## 📂 Projects
+
+### 🔹 AI-Based Smart Attendance System
+**Tech:** Python, OpenCV, MySQL  
+
+- Automated attendance using face recognition
+- Real-time face detection and matching
+- Secure MySQL-based attendance storage
+- Teacher dashboard with manual override
+- Reduced proxy attendance and manual effort
+
+---
+
+### 🔹 AgriMitra – Farmer Marketplace System
+**Tech:** Java (JSP, Servlets), MySQL, HTML, CSS, JavaScript  
+
+- Direct farmer-to-buyer marketplace
+- Role-based dashboards (Farmer, Buyer, Admin)
+- Product catalog, order management
+- Automatic delivery charge calculation
+- Strong relational database design
+
+---
+
+### 🔹 UI/UX & Frontend Projects
+**Tools:** Figma, HTML, CSS, JavaScript  
+
+- Responsive website and dashboard designs
+- Wireframes, high-fidelity UI designs
+- Posters and visual layouts
+- Focus on usability, hierarchy, and accessibility
+
+---
+
+## 🧑‍💻 Skills
+
+### Frontend & UI/UX
+<p>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" width="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" width="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="40"/>
+  <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" width="40"/>
+</p>
+
+### Programming & Backend Basics
+<p>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" width="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" width="40"/>
+</p>
+
+### Tools & Platforms
+<p>
+  <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" width="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" width="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" width="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/eclipse/eclipse-original.svg" width="40"/>
+</p>
+
+---
+
+## 🏆 Certifications
+
+- Introduction to Generative AI  
+- Java Certification – HackerRank  
+- Introduction to Amazon EC2 – AWS  
+
+---
+
+## 🌐 Portfolio & Contact
+
+- 🌐 Portfolio:  
+  <a href="https://naveenbiradarportfolio.netlify.app/">naveenbiradarportfolio.netlify.app</a>
+
+- 📧 Email: **biradarnaveen17@gmail.com**
+
+- 💼 LinkedIn:  
+  <a href="https://www.linkedin.com/in/naveen-biradar/">linkedin.com/in/naveen-biradar</a>
+
+---
+
+⭐ *Thanks for visiting my profile! Feel free to explore my repositories.*
