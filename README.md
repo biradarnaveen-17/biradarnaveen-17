@@ -1,139 +1,79 @@
-<!-- Cartoon Profile Image -->
-<p align="center">
-  <img src="https://avatars.githubusercontent.com/u/9919?s=200&v=4"
-       alt="Naveen Biradar Avatar"
-       width="180" />
-</p>
+<div align="right">
+  <img src="https://komarev.com/ghpvc/?username=biradarnaveen-17&label=Profile%20Views&color=0e75b6&style=flat-square" alt=" Profile Views"/>
+</div>
 
-<h1 align="center">Hi 👋, I'm Naveen Biradar</h1>
+<div align="center">
+  <img src="https://marketplace.canva.com/EAFEits4-uw/1/0/1600w/canva-boy-cartoon-gamer-animated-twitch-profile-photo-oEqs2yqaL8s.jpg" alt="Naveen Biradar Avatar" width="150" style="border-radius: 50%; border: 4px solid #0e75b6; padding: 4px;"/>
 
-<h3 align="center">
-Creative UI/UX Designer – Frontend Developer<br/>
-Engineering Student | India 🇮🇳
-</h3>
+  # Hi there, I'm Naveen Biradar! 👋
+  
+  ### 🚀 Frontend Developer | 🎨 UI/UX Designer | 💻 Engineering Student
+  
+  <p>
+    <em>"Designing with passion, coding with precision."</em>
+  </p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=biradarnaveen-17&label=Profile%20Views&color=0e75b6&style=flat" />
-</p>
+  <p>
+    <a href="https://naveenbiradarportfolio.netlify.app">
+      <img src="https://img.shields.io/badge/Portfolio-Visit%20Site-2ea44f?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
+    </a>
+    <a href="https://www.linkedin.com/in/naveen-biradar/">
+      <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+    </a>
+    <a href="mailto:biradarnaveen17@gmail.com">
+      <img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+    </a>
+  </p>
 
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=biradarnaveen-17&theme=flat&no-frame=true&row=1" />
-</p>
+  <br/>
+</div>
 
 ---
 
 ## 👨‍💻 About Me
 
-I’m a **Frontend Developer and UI/UX enthusiast** currently pursuing  
-**Information Science & Engineering at BMS Institute of Technology & Management**.
+I am an **Information Science & Engineering student** bridging the gap between creative design and technical implementation. 
 
-I enjoy transforming ideas into **clean, usable, and responsive web interfaces** — starting from **design in Figma** to **frontend implementation** using HTML, CSS, and JavaScript.
-
-I also have a working foundation in **Java, JDBC, and MySQL**, which helps me understand how frontend and backend systems connect.  
-I like building **end-to-end projects** with a focus on **usability, structure, and performance**.
+I specialize in building **AI-integrated applications** and designing **High-Fidelity UI/UX prototypes** using Figma. My goal is to create digital products that are not only functional but also visually stunning.
 
 ---
 
-## 🎓 Education
+## 🛠️ Technical Stack
 
-- **BE – Information Science & Engineering**  
-  BMS Institute of Technology & Management (2023 – 2027)
+<div align="center">
 
-- **PUC – Karnataka State Board**  
-  Bapuji Independent PU College (2020 – 2022)
+| **Frontend & Design** | **Backend & Core** | **Tools & Database** |
+|:---:|:---:|:---:|
+| <img src="https://skillicons.dev/icons?i=html,css,js" height="40"/> | <img src="https://skillicons.dev/icons?i=java,python,c" height="40"/> | <img src="https://skillicons.dev/icons?i=figma,mysql,git" height="40"/> |
+| HTML5 • CSS3 • JavaScript | Java • Python • C | Figma • MySQL • Git |
 
-- **SSLC – Karnataka State Board**  
-  Government High School, Jevoor (2019 – 2020)
-
----
-
-## 🔭 Currently Working On
-
-- **AI-Based Smart Attendance System**  
-  👉 <a href="https://github.com/biradarnaveen-17/AI-Based-Smart-Attendance-System.git">View Repository</a>
+</div>
 
 ---
 
-## 📂 Projects
+## 💻 Development Projects
 
-### 🔹 AI-Based Smart Attendance System
-**Tech:** Python, OpenCV, MySQL  
-
-- Automated attendance using face recognition
-- Real-time face detection and matching
-- Secure MySQL-based attendance storage
-- Teacher dashboard with manual override
-- Reduced proxy attendance and manual effort
+| ⭐ Project | 📝 Description | 🔧 Tech Stack |
+| :--- | :--- | :--- |
+| **🤖 AI Smart Attendance** | Automated system using **Face Recognition** to mark attendance, eliminating manual errors and saving time. | Python, OpenCV |
+| **📢 Online Notice Board** | A digital platform designed for colleges to broadcast circulars and events instantly, replacing traditional bulletin boards. | HTML, CSS, JS, MySQL, Web Stack |
+| **🌾 AgriMitra** | A dedicated **Farmer Marketplace** connecting farmers directly to buyers, ensuring fair pricing and transparency. | Java, JSP, MySQL |
 
 ---
 
-### 🔹 AgriMitra – Farmer Marketplace System
-**Tech:** Java (JSP, Servlets), MySQL, HTML, CSS, JavaScript  
+## 🎨 UI/UX Design Portfolio (Figma)
 
-- Direct farmer-to-buyer marketplace
-- Role-based dashboards (Farmer, Buyer, Admin)
-- Product catalog, order management
-- Automatic delivery charge calculation
-- Strong relational database design
+*Click the links below to view the interactive prototypes.*
 
----
-
-### 🔹 UI/UX & Frontend Projects
-**Tools:** Figma, HTML, CSS, JavaScript  
-
-- Responsive website and dashboard designs
-- Wireframes, high-fidelity UI designs
-- Posters and visual layouts
-- Focus on usability, hierarchy, and accessibility
+| Design Project | Description | Live Preview |
+| :--- | :--- | :---: |
+| **Gmail Clone** | A pixel-perfect recreation of the Gmail interface with responsive layouts. | [**View Prototype**](https://www.figma.com/proto/jDGAmL5pfj5NOcuoDbpuzx/Untitled?page-id=0%3A1&node-id=1-3&p=f&viewport=501%2C9%2C0.36&t=Dw0b3uH8YgzCkso3-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=31%3A49) |
+| **Online Learning App** | A modern EdTech mobile app interface focused on student engagement. | [**View Prototype**](https://www.figma.com/proto/KAJq5tLlqh2e0479AqeROw/1BY23IS132?page-id=0%3A1&node-id=5-20&p=f&viewport=409%2C235%2C0.18&t=KFA2GqKcj2R34HDn-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=1%3A54) |
+| **College Social Media** | A tailored social platform connecting students and faculty. | [**View Prototype**](https://www.figma.com/proto/WOdaOG3DFOAbRopVpqzpjY/Untitled?page-id=0%3A1&node-id=1-2&starting-point-node-id=1%3A2&t=9lz9LS8dVDUvbwqa-1) |
+| **Luxury Car Brochure** | An elegant digital brochure showcasing automotive aesthetics. | [**View Design**](https://www.figma.com/design/tI4uFTAoRBLY4REoJza8qS/Untitled?node-id=0-1&t=ACe6Qv3rKqUF5khl-1) |
+| **Email Marketing Poster** | A high-conversion visual design for email campaigns. | [**View Design**](https://www.figma.com/design/3OEyDusvq273xrPAamjME1/Untitled?node-id=0-1&t=tuoQz5HYkDYLO0ql-1) |
 
 ---
-
-## 🧑‍💻 Skills
-
-### Frontend & UI/UX
-<p>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" width="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" width="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="40"/>
-  <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" width="40"/>
-</p>
-
-### Programming & Backend Basics
-<p>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" width="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" width="40"/>
-</p>
-
-### Tools & Platforms
-<p>
-  <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" width="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" width="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" width="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/eclipse/eclipse-original.svg" width="40"/>
-</p>
-
----
-
-## 🏆 Certifications
-
-- Introduction to Generative AI  
-- Java Certification – HackerRank  
-- Introduction to Amazon EC2 – AWS  
-
----
-
-## 🌐 Portfolio & Contact
-
-- 🌐 Portfolio:  
-  <a href="https://naveenbiradarportfolio.netlify.app/">naveenbiradarportfolio.netlify.app</a>
-
-- 📧 Email: **biradarnaveen17@gmail.com**
-
-- 💼 LinkedIn:  
-  <a href="https://www.linkedin.com/in/naveen-biradar/">linkedin.com/in/naveen-biradar</a>
-
----
-
-⭐ *Thanks for visiting my profile! Feel free to explore my repositories.*
+<div align="center">
+  <p><em>Thanks for visiting my profile!</em></p>
+</div>
